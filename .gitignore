@@ -1,0 +1,33 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object and intermediate files
+*.o
+*.obj
+*.gch
+*.pch
+
+# Libraries
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# Build folders
+build/
+bin/
+obj/
+
+# Editor and OS files
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
