@@ -29,6 +29,7 @@ int main(){
     cout << head->next->data << endl;
     cout << head->next->next->data << endl;
 
+    
     // Release dynamically allocated memory
     delete first;
     delete second;
